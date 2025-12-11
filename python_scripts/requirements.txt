@@ -1,0 +1,9 @@
+
+requests
+xarray
+netCDF4
+numpy
+pandas
+google-generativeai
+python-dotenv
+rioxarray
